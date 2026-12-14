@@ -49,6 +49,5 @@ To create orthographic view of given 3D model
 
 ## RESULT
 Thus, the given 3D model is converted into orthographic view.
-```[cite: 3]
 
 
