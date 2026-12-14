@@ -20,21 +20,16 @@ To create orthographic view of given 3D model
 * Select **Create Sketch**, then choose the plane that matches the orientation of the given figure.
 * The selected plane becomes the surface on which you will draw the model’s 2D outline.
 
-![Create Sketch Menu](images/step2-create-sketch.png)
 
 ### Step 3: Draw and Finish the Sketch
 * Use the **Line** and **Circle** tools to draw the shape shown in the figure.
 * Use **Trim** to remove any unwanted parts of lines or circles, and check that the sketch matches the reference.
 * When the sketch is complete, select **Finish Sketch** to exit sketch mode and prepare the profile for 3D modeling.
 
-![Modify and Trim Menu](images/step3-modify-trim.png)
-![Finish Sketch](images/step3-finish-sketch.png)
 
 ### Step 4: Create the 3D Model
 * Select the closed sketch profile and choose **Extrude**.
 * Set the extrusion distance to give the profile the required depth, then confirm the operation to create the 3D model.
-
-![Extrude Tool](images/step4-extrude.png)
 
 ### Step 5: Create a Drawing
 * Switch from the **Design** workspace to the **Drawing** workspace.
@@ -49,8 +44,8 @@ To create orthographic view of given 3D model
 
 ## OUTPUT
 
-![3D Model](images/output-3d-model.png)
-![Orthographic Drawing](images/output-orthographic.png)
+<img width="1056" height="755" alt="image" src="https://github.com/user-attachments/assets/45d3e65e-553b-4825-8ebf-8d7d352d8fae" />
+
 
 ## RESULT
 Thus, the given 3D model is converted into orthographic view.
