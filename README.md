@@ -42,6 +42,10 @@ To create orthographic view of given 3D model
 * Move the cursor in the direction you want each view to appear (such as above it for a top view or to the side for a side view).
 * Click to place the views, then finish the command to display the model from different directions.
 
+## INPUT
+<img width="411" height="290" alt="image" src="https://github.com/user-attachments/assets/7ed48e82-b0c5-42e7-8cd9-6e1e2294cf14" />
+
+
 ## OUTPUT
 
 <img width="1056" height="755" alt="image" src="https://github.com/user-attachments/assets/45d3e65e-553b-4825-8ebf-8d7d352d8fae" />
